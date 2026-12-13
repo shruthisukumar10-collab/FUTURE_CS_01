@@ -35,4 +35,4 @@ Testing was passive only, on a site built for practice. No attacks,
 logins or form submissions were made.
 
 ## Tools
-Nmap, OWASP ZAP (passive), Firefox
+Nmap, OWASP ZAP (passive), Firefox, Canva (report design)
